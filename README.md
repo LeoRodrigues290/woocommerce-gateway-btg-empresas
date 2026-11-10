@@ -1,2 +1,3 @@
-# woocommerce-gateway-btg-empresas
-Gateway de pagamento não oficial do BTG Pactual Empresas para WooCommerce. Processe pagamentos diretamente na sua loja usando suas próprias credenciais.
+# Mudou de endereço
+
+O gateway Pix do BTG Pactual Empresas para WooCommerce agora está em **[Inky-Digital/inky-btg](https://github.com/Inky-Digital/inky-btg)**, com código, instalação e versões.
